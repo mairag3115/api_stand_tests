@@ -13,3 +13,4 @@ El objetivo de las pruebas es validar que el sistema permita crear usuarios con 
 ## Cómo ejecutar las pruebas
 1. Asegúrate de tener instaladas las dependencias.
 2. Ejecuta el comando `pytest` en la terminal desde la raíz del proyecto.
+"Este es mi proyecto de pruebas de API automatizadas"
